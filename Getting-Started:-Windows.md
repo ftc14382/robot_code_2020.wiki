@@ -1,18 +1,18 @@
 **Note**: Windows 10 has a tendency to create blinking icons on the task bar instead of popping up windows. If it looks like nothing is happening, look at the task bar.
 
 0. Get a github account.
-   A. Go to: [https://github.com/](https://github.com)
-   B. Click "Sign Up"
-   C. Create a username and a password.
-   D. Give it to coach Ron to be added to the list of github users that can update the git repository.
+   - Go to: [https://github.com/](https://github.com)
+   - Click "Sign Up"
+   - Create a username and a password.
+   - Give it to coach Ron to be added to the list of github users that can update the git repository.
 
 
 1. Download/install [notepad++, an editor](https://notepad-plus-plus.org/downloads). 
-   A. Click the link "Notepad++7.8.9:Stand with Hong Kong".
-   B. Scroll down to the "Downloads 64-bit x64" section and select "Installer"
-   C. Save the file and then run it.
-   D. Accept the defaults. You can optionally create a shortcut.
-   E. **Don't** check the greyed out choice that mentions ``APPDATA``.
+   - Click the link "Notepad++7.8.9:Stand with Hong Kong".
+   - Scroll down to the "Downloads 64-bit x64" section and select "Installer"
+   - Save the file and then run it.
+   - Accept the defaults. You can optionally create a shortcut.
+   - **Don't** check the greyed out choice that mentions ``APPDATA``.
 
 2. Download/install [the git version control program](https://git-scm.com/download/win).
    A. Click the link ""64-bit Git for Windows Setup".
