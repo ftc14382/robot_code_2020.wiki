@@ -1,0 +1,5 @@
+- [FTC Forums](https://ftcforum.firstinspires.org/)
+- [FTC Ultimate links including links to Game Manuals](https://www.firstinspires.org/resource-library/ftc/game-and-season-info)
+- [FTC Ultimate Game Manual Part 1](https://firstinspiresst01.blob.core.windows.net/first-game-changers/ftc/game-manual-part-1-traditional-events.pdf)
+- [FTC Ultimate Game Manual Part 2](https://firstinspiresst01.blob.core.windows.net/first-game-changers/ftc/game-manual-part-2-traditional-events.pdf)
+- [Free PDF Book: Learn Java for FTC](https://github.com/alan412/LearnJavaForFTC) - Also available on [amazon.com](https://www.amazon.com/dp/B08DBVKXLZ).
