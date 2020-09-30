@@ -26,5 +26,21 @@ a = 5
 print(a)
 b = 4
 print(a + b)
+quit()
 ```
+
+## Install some additional Python packages
+
+```
+python -m pip install --upgrade pip
+pip install numpy
+pip install scipy
+pip install matplotlib
+pip install scikit-learn
+pip install scikit-image
+pip install opencv-python
+```
+## Further reading
+
+1. https://docs.opencv.org/master/d9/df8/tutorial_root.html
 
