@@ -43,7 +43,11 @@ pip install opencv-python
 
 ## Download the test image
 
-https://github.com/ftc14382/robot_code_2020/wiki/skystone.png
+The test image can be found here:
+
+- https://github.com/ftc14382/robot_code_2020/wiki/skystone.png
+
+Download it and make sure that you save it to the directory where you run python.
 
 
 ## Further reading
