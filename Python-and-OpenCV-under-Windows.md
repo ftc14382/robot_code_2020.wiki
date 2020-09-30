@@ -40,6 +40,12 @@ pip install scikit-learn
 pip install scikit-image
 pip install opencv-python
 ```
+
+## Download the test image
+
+https://github.com/ftc14382/robot_code_2020/wiki/skystone.png
+
+
 ## Further reading
 
 1. https://docs.opencv.org/master/d9/df8/tutorial_root.html
