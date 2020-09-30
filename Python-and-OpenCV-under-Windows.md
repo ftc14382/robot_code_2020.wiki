@@ -15,4 +15,16 @@
 
 You should see a prompt: ``>>>``
 
+This is different than the windows prompt. You are typing directly to the Python interpreter.
+
+It will take your input as commands and maybe even do things if you tell it exactly what to do.
+
+## Try some basic python commands
+
+```
+a = 5
+print(a)
+b = 4
+print(a + b)
+```
 
